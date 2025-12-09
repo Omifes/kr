@@ -1,0 +1,4 @@
+﻿  puntk1.cpp
+C:\Users\russo\source\repos\puntk1\puntk1\puntk1.cpp(16,1): warning C4731: NumberToWords: регистр указателя фрейма "ebp" изменен встроенным кодом на языке ассемблера
+C:\Users\russo\source\repos\puntk1\puntk1\puntk1.cpp(544,1): warning C4731: NumberToWords: регистр указателя фрейма "ebp" изменен встроенным кодом на языке ассемблера
+  puntk1.vcxproj -> C:\Users\russo\source\repos\puntk1\Debug\puntk1.exe

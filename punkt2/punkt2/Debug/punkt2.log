@@ -1,0 +1,3 @@
+﻿  punkt2.cpp
+C:\Users\russo\source\repos\punkt2\punkt2\punkt2.cpp(147,1): warning C4731: ContextSwitch: регистр указателя фрейма "ebp" изменен встроенным кодом на языке ассемблера
+  punkt2.vcxproj -> C:\Users\russo\source\repos\punkt2\Debug\punkt2.exe
